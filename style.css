@@ -1908,16 +1908,9 @@ body.dark-mode .table-tags span {
 
     top: 50%;
 
-    height: 5px;
+    height: 4px;
 
-    background:
-        repeating-linear-gradient(
-            90deg,
-            #59752c 0px,
-            #59752c 24px,
-            transparent 24px,
-            transparent 34px
-        );
+    background: #59752c;
 
     z-index: 1;
 
@@ -1929,14 +1922,12 @@ body.dark-mode .table-tags span {
 
 .route-left {
     left: 10%;
-
-    right: 50%;
+    right: calc(50% + 95px);
 }
 
 
 .route-right {
-    left: 50%;
-
+    left: calc(50% + 95px);
     right: 10%;
 }
 
@@ -2722,4 +2713,31 @@ body.dark-mode .table-tags span {
         font-size: 11px;
     }
 
+}
+.bus-stand-main {
+    text-decoration: none;
+    cursor: pointer;
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.bus-stand-main:hover {
+    transform: scale(1.04);
+
+    box-shadow:
+        0 25px 55px rgba(70,90,35,0.30),
+        0 0 0 14px rgba(89,117,44,0.08);
+}
+
+.route-landmark {
+    text-decoration: none;
+
+    color: inherit;
+
+    cursor: pointer;
+}
+
+.route-landmark:hover .landmark-name {
+    color: #59752c;
 }
