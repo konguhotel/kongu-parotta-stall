@@ -1772,8 +1772,8 @@ body.dark-mode .table-tags span {
 
 }
 
-/* =====================================================
-   ADDRESS / LOCATION SECTION
+//* =====================================================
+   ADDRESS SECTION
    ===================================================== */
 
 .address-section {
@@ -1781,7 +1781,7 @@ body.dark-mode .table-tags span {
 
     background: #ebe7dc;
 
-    padding: 120px 0 130px;
+    padding: 110px 0 100px;
 
     overflow: hidden;
 }
@@ -1798,49 +1798,47 @@ body.dark-mode .table-tags span {
 
     background-image:
         radial-gradient(
-            rgba(89, 117, 44, 0.08) 1px,
+            rgba(89,117,44,0.12) 1px,
             transparent 1px
         );
 
-    background-size: 22px 22px;
+    background-size: 24px 24px;
 
-    opacity: 0.35;
+    opacity: 0.25;
 
     pointer-events: none;
 }
 
 
 .address-container {
-    position: relative;
-
-    z-index: 1;
-
-    width: 80%;
+    width: 82%;
 
     max-width: 1450px;
 
-    margin: 0 auto;
+    margin: auto;
 
-    display: grid;
+    position: relative;
 
-    grid-template-columns: 1.25fr 0.75fr;
-
-    gap: 100px;
-
-    align-items: center;
+    z-index: 1;
 }
 
 
 /* =====================================================
-   LEFT ROUTE
+   ADDRESS HEADING
    ===================================================== */
 
-.address-route {
-    position: relative;
+.address-heading {
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    margin-bottom: 70px;
 }
 
 
-.route-label {
+.address-heading span {
     color: #59752c;
 
     font-size: 11px;
@@ -1848,15 +1846,48 @@ body.dark-mode .table-tags span {
     font-weight: bold;
 
     letter-spacing: 3px;
-
-    margin-bottom: 35px;
 }
 
+
+.address-heading h2 {
+    margin: 0;
+
+    color: #302c27;
+
+    font-family:
+        "Bodoni MT",
+        "Times New Roman",
+        serif;
+
+    font-size: 75px;
+
+    font-weight: normal;
+
+    letter-spacing: -3px;
+}
+
+
+.address-heading p {
+    margin: 0;
+
+    color: #756f67;
+
+    font-family: Georgia, serif;
+
+    font-size: 18px;
+
+    font-style: italic;
+}
+
+
+/* =====================================================
+   ROUTE MAP
+   ===================================================== */
 
 .route-map {
     position: relative;
 
-    height: 270px;
+    height: 280px;
 
     display: flex;
 
@@ -1866,77 +1897,18 @@ body.dark-mode .table-tags span {
 }
 
 
-/* Main horizontal road */
-
-.route-line {
-    position: absolute;
-
-    left: 9%;
-
-    right: 9%;
-
-    top: 50%;
-
-    height: 3px;
-
-    background: #59752c;
-
-    transform: translateY(-50%);
-}
-
-
-/* Small road texture */
-
-.route-line::before,
-.route-line::after {
-    content: "";
-
-    position: absolute;
-
-    top: -8px;
-
-    width: 100%;
-
-    height: 19px;
-
-    border-top: 1px solid rgba(89, 117, 44, 0.15);
-
-    border-bottom: 1px solid rgba(89, 117, 44, 0.15);
-}
-
-
 /* =====================================================
-   BUS STAND
+   CENTRAL DHARAPURAM BUS STAND
    ===================================================== */
 
-.bus-stand {
-    position: absolute;
+.bus-stand-main {
+    position: relative;
 
-    left: 50%;
+    z-index: 5;
 
-    top: 50%;
+    width: 190px;
 
-    transform:
-        translate(-50%, -50%);
-
-    display: flex;
-
-    align-items: center;
-
-    gap: 15px;
-
-    background: #ebe7dc;
-
-    padding: 10px 20px;
-
-    z-index: 3;
-}
-
-
-.location-pin {
-    width: 48px;
-
-    height: 48px;
+    height: 190px;
 
     border-radius: 50%;
 
@@ -1946,62 +1918,187 @@ body.dark-mode .table-tags span {
 
     display: flex;
 
+    flex-direction: column;
+
     align-items: center;
 
     justify-content: center;
 
-    font-size: 16px;
+    text-align: center;
 
     box-shadow:
-        0 8px 20px
-        rgba(89, 117, 44, 0.25);
+        0 20px 45px rgba(70,90,35,0.25);
+
+    border: 7px solid #ebe7dc;
+
+    outline: 1px solid rgba(89,117,44,0.35);
 }
 
 
-.bus-label {
-    display: block;
+.bus-stand-icon {
+    width: 38px;
 
-    color: #8b8378;
+    height: 38px;
 
+    border-radius: 50%;
+
+    border: 1px solid rgba(255,255,255,0.45);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 14px;
+
+    margin-bottom: 10px;
+}
+
+
+.bus-stand-label {
     font-size: 8px;
 
     font-weight: bold;
 
     letter-spacing: 2px;
 
-    margin-bottom: 4px;
+    opacity: 0.7;
+
+    margin-bottom: 5px;
 }
 
 
-.bus-stand strong {
-    display: block;
-
-    color: #302c27;
-
+.bus-stand-main strong {
     font-family: Georgia, serif;
 
-    font-size: 16px;
+    font-size: 18px;
 
-    white-space: nowrap;
+    font-weight: normal;
+
+    line-height: 1.2;
 }
 
 
 /* =====================================================
-   BRANCHES
+   ROUTE LINES
    ===================================================== */
 
-.branch {
+.route-path {
     position: absolute;
+
+    top: 50%;
+
+    height: 2px;
+
+    background: #59752c;
+
+    z-index: 1;
+
+    transform: translateY(-50%);
+}
+
+
+.route-left {
+    left: 14%;
+
+    right: 50%;
+}
+
+
+.route-right {
+    left: 50%;
+
+    right: 14%;
+}
+
+
+/* little route dots */
+
+.route-path::before,
+.route-path::after {
+    content: "";
+
+    position: absolute;
+
+    top: 50%;
+
+    width: 8px;
+
+    height: 8px;
+
+    border-radius: 50%;
+
+    background: #59752c;
+
+    transform: translateY(-50%);
+}
+
+
+.route-left::before {
+    left: 0;
+}
+
+
+.route-left::after {
+    right: 0;
+}
+
+
+.route-right::before {
+    left: 0;
+}
+
+
+.route-right::after {
+    right: 0;
+}
+
+
+/* =====================================================
+   BRANCH BUTTONS
+   ===================================================== */
+
+.branch-card {
+    position: absolute;
+
+    z-index: 4;
 
     top: 50%;
 
     transform: translateY(-50%);
 
-    display: flex;
+    min-width: 190px;
 
-    align-items: center;
+    padding: 20px 25px;
 
-    z-index: 2;
+    border-radius: 18px;
+
+    background: rgba(255,255,255,0.55);
+
+    border: 1px solid #d4cdbf;
+
+    color: #302c27;
+
+    text-decoration: none;
+
+    box-shadow:
+        0 10px 25px rgba(70,60,40,0.06);
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.branch-card:hover {
+    background: #59752c;
+
+    color: white;
+
+    box-shadow:
+        0 15px 30px rgba(70,90,35,0.18);
 }
 
 
@@ -2013,332 +2110,339 @@ body.dark-mode .table-tags span {
 .branch-right {
     right: 0;
 
-    flex-direction: row-reverse;
-
     text-align: right;
 }
 
 
-.branch-dot {
-    width: 18px;
-
-    height: 18px;
-
-    border-radius: 50%;
-
-    background: #ebe7dc;
-
-    border: 3px solid #59752c;
-
-    box-shadow:
-        0 0 0 5px rgba(89, 117, 44, 0.1);
-}
-
-
-.branch-text {
-    padding: 0 12px;
-}
-
-
-.branch-text span {
+.branch-type {
     display: block;
-
-    color: #8b8378;
 
     font-size: 8px;
 
+    letter-spacing: 2px;
+
     font-weight: bold;
 
-    letter-spacing: 1.8px;
+    opacity: 0.6;
 
-    margin-bottom: 5px;
+    margin-bottom: 7px;
 }
 
 
-.branch-text strong {
-    color: #302c27;
-
+.branch-card strong {
     font-family: Georgia, serif;
 
-    font-size: 17px;
+    font-size: 20px;
 
     font-weight: normal;
 }
 
 
-/* =====================================================
-   ROUTE DIRECTIONS
-   ===================================================== */
+.branch-arrow {
+    display: block;
 
-.route-directions {
-    display: grid;
+    font-size: 20px;
 
-    grid-template-columns: 1fr 1fr 1fr;
+    margin-top: 8px;
 
-    margin-top: 20px;
-
-    color: #756f67;
-
-    font-size: 9px;
-
-    font-weight: bold;
-
-    letter-spacing: 1.5px;
+    opacity: 0.7;
 }
 
 
-.route-directions span:nth-child(2) {
+/* =====================================================
+   ACTION BUTTONS
+   ===================================================== */
+
+.address-actions {
+    display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    margin-top: 55px;
+}
+
+
+.address-action {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 13px 21px;
+
+    border-radius: 30px;
+
+    background: transparent;
+
+    border: 1px solid #cfc7b9;
+
+    color: #4f4a42;
+
+    text-decoration: none;
+
+    font-size: 13px;
+
+    transition:
+        background 0.25s ease,
+        color 0.25s ease,
+        border-color 0.25s ease,
+        transform 0.25s ease;
+}
+
+
+.address-action span {
+    font-size: 14px;
+
+    color: #59752c;
+}
+
+
+.address-action:hover {
+    background: #59752c;
+
+    border-color: #59752c;
+
+    color: white;
+
+    transform: translateY(-2px);
+}
+
+
+.address-action:hover span {
+    color: white;
+}
+
+
+/* =====================================================
+   NOTE
+   ===================================================== */
+
+.address-note {
     text-align: center;
 
-    color: #59752c;
-}
-
-
-.route-directions span:last-child {
-    text-align: right;
-}
-
-
-/* =====================================================
-   RIGHT ADDRESS CONTENT
-   ===================================================== */
-
-.address-content {
-    text-align: right;
-}
-
-
-.address-small-label {
-    color: #59752c;
+    color: #8a8379;
 
     font-size: 11px;
 
-    font-weight: bold;
+    letter-spacing: 0.5px;
 
-    letter-spacing: 3px;
-
-    margin-bottom: 20px;
-}
-
-
-.address-content h2 {
-    margin: 0;
-
-    color: #302c27;
-
-    font-family:
-        "Bodoni MT",
-        "Times New Roman",
-        serif;
-
-    font-size: 82px;
-
-    font-weight: bold;
-
-    line-height: 0.9;
-
-    letter-spacing: -3px;
-}
-
-
-.address-content > p {
     margin-top: 25px;
-
-    color: #756f67;
-
-    font-family: Georgia, serif;
-
-    font-size: 21px;
-
-    font-style: italic;
 }
-
-
-.address-description {
-    max-width: 430px;
-
-    margin-left: auto;
-
-    line-height: 1.8;
-
-    font-family: Arial, sans-serif !important;
-
-    font-size: 15px !important;
-
-    font-style: normal !important;
-}
-
 
 /* =====================================================
-   DARK MODE
+   ABOUT US SECTION HEADING
    ===================================================== */
 
-body.dark-mode .address-section {
-    background: #20201b;
+.about-section-heading {
+    width: 80%;
+    max-width: 1450px;
+
+    margin: 0 auto 55px;
+
+    color: #59752c;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    text-align: left;
+
+    position: relative;
+
+    padding-left: 18px;
+}
+
+.about-section-heading::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 50%;
+
+    width: 5px;
+    height: 5px;
+
+    border-radius: 50%;
+
+    background: #59752c;
+
+    transform: translateY(-50%);
 }
 
 
-body.dark-mode .address-section::before {
-    opacity: 0.15;
+@media (max-width: 700px) {
+
+    .about-section-heading {
+        width: 90%;
+
+        margin-bottom: 35px;
+
+        font-size: 10px;
+
+        letter-spacing: 3px;
+    }
+
 }
-
-
-body.dark-mode .bus-stand {
-    background: #20201b;
-}
-
-
-body.dark-mode .branch-dot {
-    background: #20201b;
-}
-
-
-body.dark-mode .address-content h2,
-body.dark-mode .branch-text strong,
-body.dark-mode .bus-stand strong {
-    color: #eeeeea;
-}
-
-
-body.dark-mode .address-content > p,
-body.dark-mode .address-description,
-body.dark-mode .route-directions {
-    color: #aaa89e;
-}
-
 
 /* =====================================================
-   ADDRESS MOBILE
+   ADDRESS — MOBILE
    ===================================================== */
 
-@media (max-width: 900px) {
+@media (max-width: 800px) {
+
+    .address-section {
+        padding: 80px 0;
+    }
+
 
     .address-container {
         width: 90%;
-
-        grid-template-columns: 1fr;
-
-        gap: 70px;
     }
 
 
-    .address-content {
-        text-align: left;
+    .address-heading {
+        display: block;
 
-        order: -1;
+        margin-bottom: 50px;
     }
 
 
-    .address-description {
-        margin-left: 0;
+    .address-heading span {
+        display: block;
+
+        margin-bottom: 18px;
     }
 
 
-    .address-content h2 {
-        font-size: 65px;
-    }
-
-}
-
-
-@media (max-width: 600px) {
-
-    .address-section {
-        padding: 80px 0 90px;
-    }
-
-
-    .address-container {
-        width: 92%;
-    }
-
-
-    .address-content h2 {
-        font-size: 55px;
+    .address-heading h2 {
+        font-size: 58px;
 
         letter-spacing: -2px;
+
+        margin-bottom: 12px;
     }
 
 
-    .address-content > p {
-        font-size: 18px;
+    .address-heading p {
+        font-size: 17px;
     }
 
 
     .route-map {
-        height: 360px;
+        height: 520px;
     }
 
 
-    /* Turn route vertical on small screens */
+    /* Vertical route */
 
-    .route-line {
+    .route-left,
+    .route-right {
         left: 50%;
 
         right: auto;
 
-        top: 12%;
+        width: 2px;
 
-        width: 3px;
+        height: 160px;
 
-        height: 76%;
+        top: auto;
 
-        transform:
-            translateX(-50%);
+        transform: translateX(-50%);
     }
 
 
-    .branch {
-        width: 100%;
+    .route-left {
+        top: 5%;
 
-        justify-content: center;
-
-        left: 0;
-
-        right: auto;
-
-        transform:
-            translateY(-50%);
+        bottom: auto;
     }
 
 
-    .branch-left {
-        top: 12%;
+    .route-right {
+        top: auto;
+
+        bottom: 5%;
     }
 
 
-    .branch-right {
-        top: 88%;
-
-        flex-direction: row;
-
-        text-align: left;
-    }
-
-
-    .bus-stand {
+    .route-path::before,
+    .route-path::after {
         left: 50%;
 
-        top: 50%;
+        top: 0;
 
-        transform:
-            translate(-50%, -50%);
+        transform: translateX(-50%);
+    }
 
-        padding: 10px;
 
-        flex-direction: column;
+    .route-path::after {
+        top: auto;
+
+        bottom: 0;
+    }
+
+
+    .bus-stand-main {
+        width: 160px;
+
+        height: 160px;
+    }
+
+
+    .bus-stand-main strong {
+        font-size: 16px;
+    }
+
+
+    .branch-card {
+        min-width: 170px;
 
         text-align: center;
     }
 
 
-    .route-directions {
-        display: none;
+    .branch-left {
+        top: 3%;
+
+        left: 50%;
+
+        transform: translateX(-50%);
     }
 
 
-    .branch-text {
-        padding: 0 10px;
+    .branch-right {
+        top: auto;
+
+        bottom: 3%;
+
+        right: auto;
+
+        left: 50%;
+
+        transform: translateX(-50%);
+
+        text-align: center;
+    }
+
+
+    .address-actions {
+        margin-top: 35px;
+
+        gap: 8px;
+    }
+
+
+    .address-action {
+        padding: 11px 15px;
+
+        font-size: 11px;
     }
 
 }
