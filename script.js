@@ -172,3 +172,274 @@ closeFeature.addEventListener("click", function () {
     });
 
 });
+
+
+/* =====================================================
+   FLOATING MENU NAVIGATOR
+   ===================================================== */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const floatingMenu =
+        document.querySelector(".floating-menu");
+
+    const floatingButton =
+        document.getElementById("floating-menu-button");
+
+    const floatingPanel =
+        document.getElementById("floating-menu-panel");
+
+    const closeButton =
+        document.getElementById("floating-menu-close");
+
+    const searchButton =
+        document.getElementById("floating-search-button");
+
+    const floatingCategories =
+        document.getElementById(
+            "floating-category-buttons"
+        );
+
+    const originalCategories =
+        document.getElementById(
+            "category-buttons"
+        );
+
+    const originalSearch =
+        document.getElementById(
+            "menu-search"
+        );
+
+
+    /* ================================================
+       OPEN / CLOSE MENU
+       ================================================ */
+
+    if (floatingButton) {
+
+        floatingButton.addEventListener(
+            "click",
+            function (event) {
+
+                event.stopPropagation();
+
+                floatingMenu.classList.toggle(
+                    "active"
+                );
+
+            }
+        );
+
+    }
+
+
+    /* ================================================
+       CLOSE BUTTON
+       ================================================ */
+
+    if (closeButton) {
+
+        closeButton.addEventListener(
+            "click",
+            function () {
+
+                floatingMenu.classList.remove(
+                    "active"
+                );
+
+            }
+        );
+
+    }
+
+
+    /* ================================================
+       CREATE CATEGORY SHORTCUTS
+       ================================================ */
+
+    function createFloatingCategories() {
+
+        if (
+            !originalCategories ||
+            !floatingCategories
+        ) {
+            return;
+        }
+
+
+        const categoryButtons =
+            originalCategories.querySelectorAll(
+                "button"
+            );
+
+
+        categoryButtons.forEach(
+            function (originalButton) {
+
+                const floatingButton =
+                    document.createElement(
+                        "button"
+                    );
+
+
+                floatingButton.className =
+                    "floating-category-button";
+
+
+                floatingButton.textContent =
+                    originalButton.textContent.trim();
+
+
+                floatingButton.addEventListener(
+                    "click",
+                    function () {
+
+                        /*
+                         * Trigger the original
+                         * category button.
+                         */
+
+                        originalButton.click();
+
+
+                        /*
+                         * Close floating menu.
+                         */
+
+                        floatingMenu.classList.remove(
+                            "active"
+                        );
+
+
+                        /*
+                         * Small delay allows the
+                         * existing menu.js scroll
+                         * behaviour to complete.
+                         */
+
+                        setTimeout(
+                            function () {
+
+                                const menuSection =
+                                    document.getElementById(
+                                        "menu"
+                                    );
+
+                                if (menuSection) {
+
+                                    /*
+                                     * Keep customer
+                                     * inside the menu.
+                                     */
+
+                                    const offset =
+                                        90;
+
+                                    const position =
+                                        menuSection.getBoundingClientRect().top
+                                        +
+                                        window.scrollY
+                                        -
+                                        offset;
+
+                                    window.scrollTo({
+                                        top: position,
+                                        behavior: "smooth"
+                                    });
+
+                                }
+
+                            },
+                            100
+                        );
+
+                    }
+                );
+
+
+                floatingCategories.appendChild(
+                    floatingButton
+                );
+
+            }
+        );
+
+    }
+
+
+    createFloatingCategories();
+
+
+    /* ================================================
+       SEARCH
+       ================================================ */
+
+    if (searchButton) {
+
+        searchButton.addEventListener(
+            "click",
+            function () {
+
+                floatingMenu.classList.remove(
+                    "active"
+                );
+
+
+                if (originalSearch) {
+
+                    const menuSection =
+                        document.getElementById(
+                            "menu"
+                        );
+
+
+                    if (menuSection) {
+
+                        menuSection.scrollIntoView({
+                            behavior: "smooth",
+                            block: "start"
+                        });
+
+                    }
+
+
+                    setTimeout(
+                        function () {
+
+                            originalSearch.focus();
+
+                        },
+                        500
+                    );
+
+                }
+
+            }
+        );
+
+    }
+
+
+    /* ================================================
+       CLICK OUTSIDE → CLOSE
+       ================================================ */
+
+    document.addEventListener(
+        "click",
+        function (event) {
+
+            if (
+                floatingMenu &&
+                !floatingMenu.contains(event.target)
+            ) {
+
+                floatingMenu.classList.remove(
+                    "active"
+                );
+
+            }
+
+        }
+    );
+
+});
