@@ -7,10 +7,6 @@ const menuData = [
         group: "DOSA & PAROTTA",
         items: [
             "Dosa",
-            "Podi Dosa",
-            "Egg Dosa",
-            "Onion Dosa",
-            "Ghee Dosa",
             "Kall Dosa",
             "Uthappam"
         ]
@@ -71,7 +67,6 @@ const menuData = [
             "Poori",
             "Pongal",
             "Tomato Rice",
-            "Vada (1pc)"
         ]
     },
 
@@ -150,7 +145,6 @@ const menuData = [
             "Chicken 65 Biriyani",
             "Mutton Varuval Biriyani",
             "Naatukozhi Varuval Biriyani",
-            "Biriyani",
             "Empty Biriyani",
             "Egg Biriyani"
         ]
