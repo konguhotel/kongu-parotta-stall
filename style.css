@@ -4179,3 +4179,398 @@ span:first-child {
     }
 
 }
+
+
+/* =========================================================
+   ADDRESS MAP — MOBILE RESPONSIVE LAYOUT
+   ========================================================= */
+
+@media (max-width: 700px) {
+
+    /* Address section */
+    .address-section {
+        padding: 70px 0 90px;
+        overflow: hidden;
+    }
+
+    .address-container {
+        width: 94%;
+        max-width: none;
+    }
+
+    /* Heading */
+    .address-heading {
+        display: block;
+        margin-bottom: 35px;
+    }
+
+    .address-heading span {
+        display: block;
+        font-size: 9px;
+        letter-spacing: 3px;
+        margin-bottom: 12px;
+    }
+
+    .address-heading h2 {
+        font-size: 48px;
+        letter-spacing: -2px;
+        margin-bottom: 8px;
+    }
+
+    .address-heading p {
+        font-size: 15px;
+    }
+
+
+    /* =====================================================
+       MOBILE MAP
+       ===================================================== */
+
+    .route-map {
+        width: 100%;
+        height: 900px;
+
+        position: relative;
+
+        display: block;
+
+        overflow: hidden;
+    }
+
+
+    /* Remove desktop horizontal route lines */
+
+    .route-left,
+    .route-right {
+        display: none;
+    }
+
+
+    /* Remove large desktop radial guide */
+
+    .regional-map-ring {
+        width: 600px;
+        height: 600px;
+        left: 50%;
+        top: 50%;
+
+        transform: translate(-50%, -50%);
+
+        opacity: 0.25;
+    }
+
+
+    /* =====================================================
+       BRANCHES
+       ===================================================== */
+
+    .branch-card {
+        min-width: 0;
+        width: 42%;
+
+        padding: 16px 12px;
+
+        border-radius: 16px;
+
+        top: 0;
+
+        text-align: center;
+    }
+
+    .branch-left {
+        left: 2%;
+        transform: none;
+    }
+
+    .branch-right {
+        right: 2%;
+        left: auto;
+        transform: none;
+        text-align: center;
+    }
+
+    .branch-card strong {
+        font-size: 16px;
+    }
+
+    .branch-type {
+        font-size: 7px;
+        letter-spacing: 2px;
+    }
+
+    .branch-arrow {
+        font-size: 17px;
+        margin-top: 5px;
+    }
+
+
+    /* =====================================================
+       CENTRAL BUS STAND
+       ===================================================== */
+
+    .bus-stand-main {
+        width: 165px;
+        height: 165px;
+
+        left: 50%;
+        top: 410px;
+
+        transform: translate(-50%, -50%);
+    }
+
+    .bus-stand-main strong {
+        font-size: 16px;
+    }
+
+    .bus-stand-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 12px;
+    }
+
+
+    /* =====================================================
+       REGIONAL TOWNS
+       ===================================================== */
+
+    .route-landmark {
+        position: absolute;
+
+        width: 125px;
+        min-width: 0;
+
+        padding: 11px 10px;
+
+        border-radius: 13px;
+
+        font-size: 13px;
+
+        z-index: 5;
+    }
+
+
+    /* ---------- TOP ---------- */
+
+    .landmark-tiruppur {
+        top: 100px;
+        left: 50%;
+
+        transform: translateX(-50%);
+    }
+
+
+    /* ---------- UPPER LEFT ---------- */
+
+    .landmark-palladam {
+        top: 180px;
+        left: 3%;
+    }
+
+
+    /* ---------- UPPER RIGHT ---------- */
+
+    .landmark-kangeyam {
+        top: 180px;
+        right: 3%;
+    }
+
+
+    /* ---------- MIDDLE LEFT ---------- */
+
+    .landmark-coimbatore {
+        top: 285px;
+        left: 2%;
+    }
+
+
+    /* ---------- MIDDLE RIGHT ---------- */
+
+    .landmark-karur {
+        top: 285px;
+        right: 2%;
+    }
+
+
+    /* ---------- LOWER LEFT ---------- */
+
+    .landmark-pollachi {
+        top: 590px;
+        left: 3%;
+    }
+
+
+    .landmark-udumalai {
+        top: 680px;
+        left: 3%;
+    }
+
+
+    /* ---------- LOWER RIGHT ---------- */
+
+    .landmark-palani {
+        top: 680px;
+        right: 3%;
+    }
+
+
+    .landmark-oddanchatram {
+        top: 590px;
+        right: 3%;
+    }
+
+
+    /* =====================================================
+       LANDMARK NUMBER
+       ===================================================== */
+
+    .landmark-number {
+        width: 27px;
+        height: 27px;
+
+        font-size: 8px;
+    }
+
+
+    /* =====================================================
+       LANDMARK ICON
+       ===================================================== */
+
+    .landmark-dot {
+        width: 30px;
+        height: 30px;
+    }
+
+
+    /* =====================================================
+       LANDMARK TEXT
+       ===================================================== */
+
+    .landmark-name {
+        font-size: 12px;
+        white-space: nowrap;
+    }
+
+}
+
+/* =====================================================
+   ABOUT US — CENTERED SECTION HEADING
+   ===================================================== */
+
+.about-heading {
+    width: 82%;
+    max-width: 1450px;
+
+    margin: 0 auto 70px;
+
+    text-align: center;
+}
+
+
+/* Small label */
+
+.about-heading-label {
+    color: #59752c;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 18px;
+}
+
+
+/* Main heading */
+
+.about-heading h2 {
+    margin: 0;
+
+    color: #302c27;
+
+    font-family:
+        "Bodoni MT",
+        "Times New Roman",
+        serif;
+
+    font-size: 75px;
+
+    font-weight: normal;
+
+    letter-spacing: -3px;
+
+    line-height: 1;
+}
+
+
+/* Subtitle */
+
+.about-heading p {
+    margin: 18px 0 0;
+
+    color: #756f67;
+
+    font-family: Georgia, serif;
+
+    font-size: 18px;
+
+    font-style: italic;
+}
+
+
+/* =====================================================
+   ABOUT US — MOBILE
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    .about-heading {
+        width: 90%;
+
+        margin-bottom: 45px;
+    }
+
+
+    .about-heading-label {
+        font-size: 9px;
+
+        letter-spacing: 3px;
+
+        margin-bottom: 14px;
+    }
+
+
+    .about-heading h2 {
+        font-size: 48px;
+
+        letter-spacing: -2px;
+    }
+
+
+    .about-heading p {
+        font-size: 15px;
+
+        margin-top: 14px;
+    }
+
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding: 0 15px;
+    }
+
+    h1 {
+        font-size: 32px;
+    }
+
+    .menu {
+        flex-direction: column;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+}
