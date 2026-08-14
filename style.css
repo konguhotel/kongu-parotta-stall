@@ -1772,7 +1772,7 @@ body.dark-mode .table-tags span {
 
 }
 
-//* =====================================================
+/* =====================================================
    ADDRESS SECTION
    ===================================================== */
 
@@ -1823,7 +1823,7 @@ body.dark-mode .table-tags span {
 }
 
 
-//* =====================================================
+/* =====================================================
    ADDRESS HEADING
    ===================================================== */
 
@@ -2740,4 +2740,698 @@ body.dark-mode .table-tags span {
 
 .route-landmark:hover .landmark-name {
     color: #59752c;
+}
+
+/* =====================================================
+   REGIONAL ADDRESS MAP
+   ===================================================== */
+
+.regional-map {
+    position: relative;
+    width: 100%;
+    height: 620px;
+    margin-top: 35px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(89, 117, 44, 0.06),
+            transparent 38%
+        );
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   DECORATIVE MAP ORBIT
+   ===================================================== */
+
+.regional-orbit {
+    position: absolute;
+
+    width: 560px;
+    height: 560px;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    border: 1px dashed rgba(89, 117, 44, 0.16);
+
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+
+/* =====================================================
+   CENTRAL DHARAPURAM BUS STAND
+   ===================================================== */
+
+.regional-center {
+    position: absolute;
+
+    left: 50%;
+    top: 50%;
+
+    transform: translate(-50%, -50%);
+
+    width: 220px;
+    height: 220px;
+
+    border-radius: 50%;
+
+    background:
+        linear-gradient(
+            145deg,
+            #6f9432,
+            #4f7024
+        );
+
+    color: white;
+
+    text-decoration: none;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    z-index: 10;
+
+    border: 8px solid #ebe7dc;
+
+    box-shadow:
+        0 20px 50px rgba(63, 82, 30, 0.25),
+        0 0 0 1px rgba(89, 117, 44, 0.25);
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.regional-center:hover {
+    transform:
+        translate(-50%, -50%)
+        scale(1.04);
+
+    box-shadow:
+        0 25px 60px rgba(63, 82, 30, 0.35);
+}
+
+
+.regional-star {
+    width: 42px;
+    height: 42px;
+
+    border: 1px solid rgba(255,255,255,0.45);
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 18px;
+
+    margin-bottom: 10px;
+}
+
+
+.regional-start {
+    font-size: 9px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    opacity: 0.75;
+
+    margin-bottom: 8px;
+}
+
+
+.regional-center strong {
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 21px;
+
+    font-weight: normal;
+
+    line-height: 1.25;
+}
+
+
+/* =====================================================
+   BRANCH CARDS
+   ===================================================== */
+
+.regional-branch {
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    width: 215px;
+
+    padding: 24px 28px;
+
+    border-radius: 20px;
+
+    background: rgba(255,255,255,0.9);
+
+    border: 1px solid #d8cfbf;
+
+    color: #302c27;
+
+    text-decoration: none;
+
+    z-index: 8;
+
+    box-shadow:
+        0 12px 30px rgba(70,60,40,0.08);
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+
+.regional-branch:hover {
+    background: #59752c;
+
+    color: white;
+
+    box-shadow:
+        0 18px 40px rgba(70,90,35,0.22);
+}
+
+
+.regional-branch-left {
+    left: 0;
+}
+
+
+.regional-branch-right {
+    right: 0;
+
+    text-align: right;
+}
+
+
+.regional-branch span {
+    display: block;
+
+    font-size: 8px;
+
+    font-weight: bold;
+
+    letter-spacing: 3px;
+
+    opacity: 0.55;
+
+    margin-bottom: 8px;
+}
+
+
+.regional-branch strong {
+    display: block;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 22px;
+
+    font-weight: normal;
+}
+
+
+.regional-branch b {
+    display: block;
+
+    font-size: 21px;
+
+    font-weight: normal;
+
+    margin-top: 8px;
+
+    opacity: 0.7;
+}
+
+
+/* =====================================================
+   REGIONAL TOWNS
+   ===================================================== */
+
+.regional-town {
+    position: absolute;
+
+    z-index: 6;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 8px;
+
+    transform: translate(-50%, -50%);
+}
+
+
+.town-icon {
+    width: 34px;
+    height: 34px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    font-size: 13px;
+
+    box-shadow:
+        0 6px 15px rgba(0,0,0,0.12);
+}
+
+
+.town-card {
+    position: relative;
+
+    min-width: 125px;
+
+    padding: 12px 17px;
+
+    border-radius: 14px;
+
+    background: rgba(255,255,255,0.94);
+
+    border: 1px solid #ded6c9;
+
+    color: #302c27;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: 15px;
+
+    box-shadow:
+        0 8px 22px rgba(70,60,40,0.08);
+
+    white-space: nowrap;
+}
+
+
+.town-card span {
+    position: absolute;
+
+    top: -10px;
+    right: -10px;
+
+    width: 25px;
+    height: 25px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 8px;
+
+    font-weight: bold;
+
+    box-shadow:
+        0 5px 12px rgba(0,0,0,0.12);
+}
+
+
+/* =====================================================
+   VIBRANT TOWN COLOURS
+   ===================================================== */
+
+.town-blue .town-icon,
+.town-blue .town-card span {
+    background: #3f78bd;
+}
+
+
+.town-purple .town-icon,
+.town-purple .town-card span {
+    background: #7654b5;
+}
+
+
+.town-teal .town-icon,
+.town-teal .town-card span {
+    background: #299b91;
+}
+
+
+.town-yellow .town-icon,
+.town-yellow .town-card span {
+    background: #d69b2d;
+}
+
+
+.town-orange .town-icon,
+.town-orange .town-card span {
+    background: #dc6b32;
+}
+
+
+.town-coral .town-icon,
+.town-coral .town-card span {
+    background: #d85b57;
+}
+
+
+.town-green .town-icon,
+.town-green .town-card span {
+    background: #628d3b;
+}
+
+
+.town-pink .town-icon,
+.town-pink .town-card span {
+    background: #b75a87;
+}
+
+
+.town-brown .town-icon,
+.town-brown .town-card span {
+    background: #8a6848;
+}
+
+
+/* =====================================================
+   TOWN POSITIONS
+   ===================================================== */
+
+/*
+   IMPORTANT:
+   Coimbatore and Palladam are intentionally positioned
+   according to your requested swapped arrangement.
+*/
+
+
+/* Palladam — upper left */
+.town-palladam {
+    left: 25%;
+    top: 27%;
+}
+
+
+/* Coimbatore — below Palladam */
+.town-coimbatore {
+    left: 18%;
+    top: 43%;
+}
+
+
+/* Tiruppur — upper area */
+.town-tiruppur {
+    left: 37%;
+    top: 15%;
+}
+
+
+/* Kangeyam — upper right */
+.town-kangeyam {
+    left: 69%;
+    top: 19%;
+}
+
+
+/* Karur — far upper right */
+.town-karur {
+    left: 84%;
+    top: 37%;
+}
+
+
+/* Pollachi — lower left */
+.town-pollachi {
+    left: 23%;
+    top: 69%;
+}
+
+
+/* Udumalaipettai — lower left */
+.town-udumalai {
+    left: 37%;
+    top: 82%;
+}
+
+
+/* Palani — lower middle */
+.town-palani {
+    left: 58%;
+    top: 85%;
+}
+
+
+/* Oddanchatram — lower right */
+.town-oddanchatram {
+    left: 75%;
+    top: 72%;
+}
+
+
+/* =====================================================
+   SUBTLE ROUTE CONNECTIONS
+   ===================================================== */
+
+.regional-map::before {
+    content: "";
+
+    position: absolute;
+
+    left: 8%;
+    right: 8%;
+
+    top: 50%;
+
+    height: 3px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #59752c 12%,
+            #59752c 88%,
+            transparent
+        );
+
+    opacity: 0.65;
+
+    z-index: 1;
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 800px) {
+
+    .regional-map {
+        height: 900px;
+
+        margin-top: 25px;
+
+        overflow: hidden;
+    }
+
+
+    .regional-orbit {
+        width: 500px;
+        height: 500px;
+    }
+
+
+    .regional-center {
+        width: 175px;
+        height: 175px;
+
+        top: 50%;
+    }
+
+
+    .regional-center strong {
+        font-size: 17px;
+    }
+
+
+    .regional-star {
+        width: 34px;
+        height: 34px;
+
+        font-size: 14px;
+    }
+
+
+    .regional-start {
+        font-size: 7px;
+
+        letter-spacing: 2px;
+    }
+
+
+    .regional-branch {
+        width: 155px;
+
+        padding: 17px;
+
+        top: auto;
+
+        transform: none;
+    }
+
+
+    .regional-branch-left {
+        left: 5%;
+
+        top: 7%;
+    }
+
+
+    .regional-branch-right {
+        right: 5%;
+
+        top: 7%;
+    }
+
+
+    .regional-branch strong {
+        font-size: 17px;
+    }
+
+
+    .regional-town {
+        transform: translate(-50%, -50%) scale(0.85);
+    }
+
+
+    .town-palladam {
+        left: 20%;
+        top: 30%;
+    }
+
+
+    .town-coimbatore {
+        left: 20%;
+        top: 42%;
+    }
+
+
+    .town-tiruppur {
+        left: 50%;
+        top: 20%;
+    }
+
+
+    .town-kangeyam {
+        left: 80%;
+        top: 30%;
+    }
+
+
+    .town-karur {
+        left: 83%;
+        top: 43%;
+    }
+
+
+    .town-pollachi {
+        left: 18%;
+        top: 67%;
+    }
+
+
+    .town-udumalai {
+        left: 20%;
+        top: 80%;
+    }
+
+
+    .town-palani {
+        left: 50%;
+        top: 84%;
+    }
+
+
+    .town-oddanchatram {
+        left: 82%;
+        top: 70%;
+    }
+
+
+    .regional-map::before {
+        display: none;
+    }
+}
+
+
+/* =====================================================
+   SMALL PHONES
+   ===================================================== */
+
+@media (max-width: 500px) {
+
+    .regional-map {
+        height: 950px;
+    }
+
+
+    .regional-branch {
+        width: 135px;
+
+        padding: 14px;
+    }
+
+
+    .regional-branch strong {
+        font-size: 15px;
+    }
+
+
+    .regional-town {
+        transform:
+            translate(-50%, -50%)
+            scale(0.72);
+    }
+
+
+    .regional-center {
+        width: 160px;
+        height: 160px;
+    }
+
+
+    .regional-center strong {
+        font-size: 15px;
+    }
+
 }
