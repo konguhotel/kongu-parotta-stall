@@ -443,3 +443,102 @@ document.addEventListener("DOMContentLoaded", function () {
     );
 
 });
+
+/* =====================================================
+   MENU HEADER — OPEN / CLOSE
+   ===================================================== */
+
+document.addEventListener(
+    "DOMContentLoaded",
+    function () {
+
+        const menuSection =
+            document.getElementById("menu");
+
+        const menuHeader =
+            document.getElementById(
+                "menu-header-trigger"
+            );
+
+        const openButton =
+            document.getElementById(
+                "open-menu-button"
+            );
+
+
+        if (
+            !menuSection ||
+            !menuHeader
+        ) {
+            return;
+        }
+
+
+        function openDetailedMenu() {
+
+            menuSection.classList.add(
+                "menu-open"
+            );
+
+        }
+
+
+        function closeDetailedMenu() {
+
+            menuSection.classList.remove(
+                "menu-open"
+            );
+
+        }
+
+
+        /*
+         * Clicking anywhere in the
+         * menu header opens the menu.
+         */
+
+        menuHeader.addEventListener(
+            "click",
+            function (event) {
+
+                /*
+                 * Do not toggle when the
+                 * customer clicks the PDF.
+                 */
+
+                if (
+                    event.target.closest(
+                        ".pdf-link"
+                    )
+                ) {
+                    return;
+                }
+
+
+                openDetailedMenu();
+
+            }
+        );
+
+
+        /*
+         * Big button
+         */
+
+        if (openButton) {
+
+            openButton.addEventListener(
+                "click",
+                function (event) {
+
+                    event.stopPropagation();
+
+                    openDetailedMenu();
+
+                }
+            );
+
+        }
+
+    }
+);

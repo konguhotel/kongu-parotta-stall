@@ -3864,3 +3864,318 @@ span:first-child {
     }
 
 }
+
+/* =====================================================
+   MENU — CLICK TO EXPAND
+   ===================================================== */
+
+.menu-header-trigger {
+
+    position: relative;
+
+    display: flex;
+
+    align-items: flex-end;
+
+    justify-content: space-between;
+
+    gap: 50px;
+
+    padding: 55px 45px 45px;
+
+    margin-bottom: 0;
+
+    border-radius: 28px;
+
+    border: 1px solid #ded6c8;
+
+    background:
+        linear-gradient(
+            135deg,
+            #fbfaf6,
+            #f4f1e9
+        );
+
+    cursor: pointer;
+
+    overflow: hidden;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* subtle decorative glow */
+
+.menu-header-trigger::before {
+
+    content: "";
+
+    position: absolute;
+
+    width: 220px;
+    height: 220px;
+
+    right: -80px;
+    top: -100px;
+
+    border-radius: 50%;
+
+    background:
+        rgba(89,117,44,0.10);
+
+    pointer-events: none;
+}
+
+
+.menu-header-trigger:hover {
+
+    transform: translateY(-3px);
+
+    border-color: #b8aa92;
+
+    box-shadow:
+        0 20px 50px
+        rgba(60,50,35,0.10);
+}
+
+
+/* =====================================================
+   HEADER ACTIONS
+   ===================================================== */
+
+.menu-header-actions {
+
+    position: relative;
+
+    z-index: 2;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-end;
+
+    gap: 14px;
+
+    min-width: 240px;
+}
+
+
+.menu-scroll-hint {
+
+    color: #7c756c;
+
+    font-size: 11px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =====================================================
+   BIG MENU BUTTON
+   ===================================================== */
+
+.open-menu-button {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    min-width: 235px;
+
+    padding: 17px 21px;
+
+    border: none;
+
+    border-radius: 50px;
+
+    background: #59752c;
+
+    color: white;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 12px 30px
+        rgba(89,117,44,0.25);
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.open-menu-button strong {
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    border-radius: 50%;
+
+    background: rgba(255,255,255,0.16);
+
+    font-size: 18px;
+
+    transition:
+        transform 0.3s ease;
+}
+
+
+.menu-header-trigger:hover
+.open-menu-button {
+
+    background: #6d8c35;
+
+    box-shadow:
+        0 16px 35px
+        rgba(89,117,44,0.32);
+}
+
+
+.menu-header-trigger:hover
+.open-menu-button strong {
+
+    transform: translateY(3px);
+}
+
+
+/* =====================================================
+   DETAILED MENU — CLOSED
+   ===================================================== */
+
+.detailed-menu {
+
+    display: none;
+
+    opacity: 0;
+
+    transform: translateY(-15px);
+}
+
+
+/* =====================================================
+   DETAILED MENU — OPEN
+   ===================================================== */
+
+.menu-section.menu-open
+.detailed-menu {
+
+    display: block;
+
+    animation:
+        menuReveal
+        0.45s ease
+        forwards;
+}
+
+
+@keyframes menuReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform:
+            translateY(-15px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform:
+            translateY(0);
+
+    }
+
+}
+
+
+/* =====================================================
+   OPEN HEADER STATE
+   ===================================================== */
+
+.menu-section.menu-open
+.menu-header-trigger {
+
+    border-color: #59752c;
+
+    margin-bottom: 45px;
+}
+
+
+.menu-section.menu-open
+.open-menu-button strong {
+
+    transform: rotate(180deg);
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 700px) {
+
+    .menu-header-trigger {
+
+        display: block;
+
+        padding: 35px 25px;
+
+        border-radius: 22px;
+    }
+
+
+    .menu-header-actions {
+
+        align-items: flex-start;
+
+        margin-top: 30px;
+
+        min-width: 0;
+    }
+
+
+    .menu-scroll-hint {
+
+        display: block;
+    }
+
+
+    .open-menu-button {
+
+        width: 100%;
+
+        min-width: 0;
+    }
+
+
+    .menu-section.menu-open
+    .menu-header-trigger {
+
+        margin-bottom: 30px;
+    }
+
+}
