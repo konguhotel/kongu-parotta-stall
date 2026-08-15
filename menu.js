@@ -2,166 +2,11 @@
 
 const menuData = [
 
-    {
-        name: "Dosa",
-        group: "DOSA & PAROTTA",
-        items: [
-            "Dosa",
-            "Kall Dosa",
-            "Uthappam"
-        ]
-    },
+
+    
 
     {
-        name: "Roast",
-        group: "DOSA & PAROTTA",
-        items: [
-            "Plain Roast",
-            "Podi Roast",
-            "Egg Roast",
-            "Onion Roast",
-            "Ghee Roast",
-            "Ghee Podi Roast",
-            "Ghee Onion Roast",
-            "Masal Roast",
-            "Podi Onion Roast"
-        ]
-    },
-
-    {
-        name: "Parotta Items",
-        group: "DOSA & PAROTTA",
-        items: [
-            "Parotta",
-            "Chapathi",
-            "Egg Chapathi",
-            "Veechu Parotta",
-            "Mutta Veechu Parotta",
-            "Bun Parotta",
-            "Veg Kothu Parotta",
-            "Kothu Parotta",
-            "Chicken Kothu Parotta",
-            "Mutton Kothu Parotta",
-            "Nool Parotta",
-            "Chilli Parotta"
-        ]
-    },
-
-    {
-        name: "Master Special",
-        group: "HOUSE FAVOURITES",
-        items: [
-            "Chicken Kari-Dosa",
-            "Mutton Kari-Dosa",
-            "Vazhai Ilai Parotta",
-            "Nool Parotta",
-            "Chicken Murthapa"
-        ]
-    },
-
-    {
-        name: "South Indian",
-        group: "SOUTH INDIAN",
-        items: [
-            "Idly",
-            "Poori",
-            "Pongal",
-            "Tomato Rice",
-        ]
-    },
-
-    {
-        name: "Tandoor Breads",
-        group: "TANDOOR",
-        items: [
-            "Naan (Plain, Butter, Garlic)",
-            "Roti (Plain, Butter, Garlic)",
-            "Kulcha (Plain, Butter, Garlic)"
-        ]
-    },
-
-    {
-        name: "Chinese Rice",
-        group: "MAIN COURSE",
-        items: [
-            "Chicken Fried Rice",
-            "Mutton Fried Rice",
-            "Egg Fried Rice",
-            "Veg Fried Rice",
-            "Mixed Veg Rice",
-            "Mushroom Fried Rice",
-            "Paneer Fried Rice"
-        ]
-    },
-
-    {
-        name: "Schezwan Rice",
-        group: "MAIN COURSE",
-        items: [
-            "Schezwan Chicken Rice",
-            "Schezwan Mutton Rice",
-            "Schezwan Egg Rice",
-            "Schezwan Veg Rice",
-            "Schezwan Mixed Veg Rice",
-            "Schezwan Mushroom Rice",
-            "Schezwan Paneer Rice"
-        ]
-    },
-
-    {
-        name: "Chinese Noodles",
-        group: "MAIN COURSE",
-        items: [
-            "Chicken Noodles",
-            "Mutton Noodles",
-            "Egg Noodles",
-            "Veg Noodles",
-            "Mixed Veg Noodles",
-            "Mushroom Noodles",
-            "Paneer Noodles"
-        ]
-    },
-
-    {
-        name: "Schezwan Noodles",
-        group: "MAIN COURSE",
-        items: [
-            "Schezwan Chicken Noodles",
-            "Schezwan Mutton Noodles",
-            "Schezwan Egg Noodles",
-            "Schezwan Veg Noodles",
-            "Schezwan Mixed Veg Noodles",
-            "Schezwan Mushroom Noodles",
-            "Schezwan Paneer Noodles"
-        ]
-    },
-
-    {
-        name: "Biriyani",
-        group: "MAIN COURSE",
-        items: [
-            "Chicken Biriyani",
-            "Chicken Varuval Biriyani",
-            "Chicken 65 Biriyani",
-            "Mutton Varuval Biriyani",
-            "Naatukozhi Varuval Biriyani",
-            "Empty Biriyani",
-            "Egg Biriyani"
-        ]
-    },
-
-    {
-        name: "Meals",
-        group: "MAIN COURSE",
-        items: [
-            "Veg Meal (Unlimited)",
-            "Non-Veg Meal (Unlimited)",
-            "Extra Rice"
-        ]
-    },
-
-    {
-        name: "Naatukozhi",
+        name: "Naatukozhi Starters",
         group: "STARTERS",
         items: [
             "Naatukozhi Pepper Fry",
@@ -174,7 +19,7 @@ const menuData = [
     },
 
     {
-        name: "Mutton",
+        name: "Mutton Starters",
         group: "STARTERS",
         items: [
             "Mutton Pepper Fry",
@@ -230,7 +75,7 @@ const menuData = [
     },
 
     {
-        name: "Sea-food",
+        name: "Sea-food Starters",
         group: "STARTERS",
         items: [
             "Fish 65",
@@ -309,6 +154,147 @@ const menuData = [
             "Nandu Pepper Masala",
             "Prawn Masala",
             "Prawn Pepper Gravy"
+        ]
+    },
+
+    {
+        name: "Roast",
+        group: "ROAST & PAROTTA",
+        items: [
+            "Dosa",
+            "Kall Dosa",
+            "Uthappam",
+            "Plain Roast",
+            "Podi Roast",
+            "Egg Roast",
+            "Onion Roast",
+            "Ghee Roast",
+            "Ghee Podi Roast",
+            "Ghee Onion Roast",
+            "Masal Roast",
+            "Podi Onion Roast"
+        ]
+    },
+
+    {
+        name: "Parotta Items",
+        group: "ROAST & PAROTTA",
+        items: [
+            "Parotta",
+            "Chapathi",
+            "Egg Chapathi",
+            "Veechu Parotta",
+            "Mutta Veechu Parotta",
+            "Bun Parotta",
+            "Veg Kothu Parotta",
+            "Kothu Parotta",
+            "Chicken Kothu Parotta",
+            "Mutton Kothu Parotta",
+            "Nool Parotta",
+            "Chilli Parotta"
+        ]
+    },
+
+    {
+        name: "Master Special",
+        group: "HOUSE FAVOURITES",
+        items: [
+            "Chicken Kari-Dosa",
+            "Mutton Kari-Dosa",
+            "Vazhai Ilai Parotta",
+            "Nool Parotta",
+            "Chicken Murthapa"
+        ]
+    },
+
+    {
+        name: "South Indian",
+        group: "SOUTH INDIAN",
+        items: [
+            "Idly",
+            "Poori",
+            "Pongal",
+            "Tomato Rice",
+        ]
+    },
+
+    {
+        name: "Tandoor Breads",
+        group: "TANDOOR",
+        items: [
+            "Naan (Plain, Butter, Garlic)",
+            "Roti (Plain, Butter, Garlic)",
+            "Kulcha (Plain, Butter, Garlic)"
+        ]
+    },
+
+    {
+        name: "Chinese Rice",
+        group: "MAIN COURSE",
+        items: [
+            "Chicken Fried Rice",
+            "Mutton Fried Rice",
+            "Egg Fried Rice",
+            "Veg Fried Rice",
+            "Mixed Veg Rice",
+            "Mushroom Fried Rice",
+            "Paneer Fried Rice",
+            "Schezwan Chicken Rice",
+            "Schezwan Mutton Rice",
+            "Schezwan Egg Rice",
+            "Schezwan Veg Rice",
+            "Schezwan Mixed Veg Rice",
+            "Schezwan Mushroom Rice",
+            "Schezwan Paneer Rice"
+        ]
+    },
+
+    
+
+    {
+        name: "Chinese Noodles",
+        group: "MAIN COURSE",
+        items: [
+            "Chicken Noodles",
+            "Mutton Noodles",
+            "Egg Noodles",
+            "Veg Noodles",
+            "Mixed Veg Noodles",
+            "Mushroom Noodles",
+            "Paneer Noodles",
+            "Schezwan Chicken Noodles",
+            "Schezwan Mutton Noodles",
+            "Schezwan Egg Noodles",
+            "Schezwan Veg Noodles",
+            "Schezwan Mixed Veg Noodles",
+            "Schezwan Mushroom Noodles",
+            "Schezwan Paneer Noodles"
+        ]
+    },
+
+    
+
+    {
+        name: "Biriyani",
+        group: "MAIN COURSE",
+        items: [
+            "Chicken Biriyani",
+            "Chicken Varuval Biriyani",
+            "Chicken 65 Biriyani",
+            "Mutton Varuval Biriyani",
+            "Naatukozhi Varuval Biriyani",
+            "Empty Biriyani",
+            "Egg Biriyani"
+        ]
+    },
+
+    {
+        name: "Meals",
+        group: "MAIN COURSE",
+        items: [
+            "Veg Meal (Unlimited)",
+            "Non-Veg Meal (Unlimited)",
+            "Extra Rice"
         ]
     }
 

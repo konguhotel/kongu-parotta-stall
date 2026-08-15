@@ -542,3 +542,22 @@ document.addEventListener(
 
     }
 );
+
+const openMenuButton = document.getElementById("open-menu-button");
+const detailedMenu = document.getElementById("detailed-menu");
+
+openMenuButton.addEventListener("click", function () {
+
+    detailedMenu.classList.toggle("expanded");
+
+    const isExpanded = detailedMenu.classList.contains("expanded");
+
+    if (isExpanded) {
+        openMenuButton.querySelector("span").textContent = "CLOSE FULL MENU";
+        openMenuButton.querySelector("strong").textContent = "↑";
+    } else {
+        openMenuButton.querySelector("span").textContent = "EXPLORE FULL MENU";
+        openMenuButton.querySelector("strong").textContent = "↓";
+    }
+
+});

@@ -3251,143 +3251,196 @@ body.dark-mode .table-tags span {
 
 
 /* =====================================================
-   MOBILE
+   RESPONSIVE ADDRESS SECTION
    ===================================================== */
 
+/* TABLET + MOBILE */
 @media (max-width: 800px) {
 
+    .address-section {
+        padding: 70px 0 80px;
+        overflow: hidden;
+    }
+
+    .address-container {
+        width: 92%;
+        max-width: 100%;
+    }
+
+    /* ---------- ADDRESS HEADING ---------- */
+
+    .address-heading {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .address-heading span {
+        font-size: 9px;
+        letter-spacing: 2.5px;
+    }
+
+    .address-heading h2 {
+        font-size: 48px;
+        letter-spacing: -1.5px;
+        line-height: 1;
+    }
+
+    .address-heading p {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+
+    /* ---------- MAP ---------- */
+
     .regional-map {
+        width: 100%;
         height: 900px;
-
-        margin-top: 25px;
-
+        margin-top: 20px;
         overflow: hidden;
     }
 
 
+    /* ---------- ORBIT ---------- */
+
     .regional-orbit {
-        width: 500px;
-        height: 500px;
+        width: 470px;
+        height: 470px;
     }
 
+
+    /* ---------- CENTER ---------- */
 
     .regional-center {
         width: 175px;
         height: 175px;
-
-        top: 50%;
+        top: 55%;
     }
-
 
     .regional-center strong {
         font-size: 17px;
     }
 
-
     .regional-star {
         width: 34px;
         height: 34px;
-
         font-size: 14px;
     }
 
-
     .regional-start {
         font-size: 7px;
-
         letter-spacing: 2px;
     }
 
 
+    /* ---------- BRANCH CARDS ---------- */
+
     .regional-branch {
-        width: 155px;
-
-        padding: 17px;
-
-        top: auto;
-
+        width: 140px;
+        padding: 15px 14px;
+        top: 5%;
         transform: none;
     }
 
-
     .regional-branch-left {
-        left: 5%;
-
-        top: 7%;
+        left: 2%;
     }
-
 
     .regional-branch-right {
-        right: 5%;
-
-        top: 7%;
+        right: 2%;
     }
 
-
     .regional-branch strong {
+        font-size: 16px;
+    }
+
+    .regional-branch span {
+        font-size: 7px;
+        letter-spacing: 2px;
+    }
+
+    .regional-branch b {
         font-size: 17px;
     }
 
 
+    /* ---------- TOWNS ---------- */
+
     .regional-town {
-        transform: translate(-50%, -50%) scale(0.85);
+        transform:
+            translate(-50%, -50%)
+            scale(0.68);
+        transform-origin: center;
     }
 
 
-    .town-palladam {
-        left: 25%;
-        top: 31%;
-    }
-
-
-    .town-coimbatore {
-        left: 20%;
-        top: 45%;
-    }
-
-
+    /* Tiruppur */
     .town-tiruppur {
         left: 50%;
-        top: 20%;
+        top: 19%;
     }
 
 
-    .town-kangeyam {
-        left: 80%;
+    /* Palladam */
+    .town-palladam {
+        left: 20%;
         top: 30%;
     }
 
 
+    /* Kangeyam */
+    .town-kangeyam {
+        left: 78%;
+        top: 31%;
+    }
+
+
+    /* Karur */
     .town-karur {
-        left: 84%;
-        top: 32%;
+        left: 78%;
+        top: 43%;
     }
 
 
-    .town-pollachi {
-        left: 18%;
-        top: 67%;
-    }
-
-
-    .town-udumalai {
+    /* Coimbatore */
+    .town-coimbatore {
         left: 20%;
-        top: 80%;
+        top: 44%;
     }
 
 
-    .town-palani {
-        left: 50%;
-        top: 84%;
-    }
-
-
-    .town-oddanchatram {
-        left: 82%;
+    /* Pollachi */
+    .town-pollachi {
+        left: 20%;
         top: 70%;
     }
 
 
+    /* Oddanchatram */
+    .town-oddanchatram {
+        left: 80%;
+        top: 70%;
+    }
+
+
+    /* Udumalaipettai */
+    .town-udumalai {
+        left: 25%;
+        top: 84%;
+    }
+
+
+    /* Palani */
+    .town-palani {
+        left: 70%;
+        top: 85%;
+    }
+
+
+    /* Remove horizontal connecting line */
     .regional-map::before {
         display: none;
     }
@@ -3400,40 +3453,127 @@ body.dark-mode .table-tags span {
 
 @media (max-width: 500px) {
 
-    .regional-map {
-        height: 950px;
+    .address-section {
+        padding-top: 55px;
     }
 
+    .address-container {
+        width: 94%;
+    }
+
+    .address-heading {
+        margin-bottom: 20px;
+    }
+
+    .address-heading h2 {
+        font-size: 42px;
+    }
+
+    .address-heading p {
+        font-size: 13px;
+    }
+
+
+    /* ---------- MAP ---------- */
+
+    .regional-map {
+        height: 900px;
+        margin-top: 15px;
+    }
+
+
+    /* ---------- BRANCHES ---------- */
 
     .regional-branch {
         width: 135px;
-
-        padding: 14px;
+        padding: 13px 12px;
     }
 
+    .regional-branch-left {
+        left: 1%;
+    }
+
+    .regional-branch-right {
+        right: 1%;
+    }
 
     .regional-branch strong {
         font-size: 15px;
     }
 
 
+    /* ---------- TOWNS ---------- */
+
     .regional-town {
         transform:
             translate(-50%, -50%)
-            scale(0.72);
+            scale(0.62);
     }
 
+
+    .town-tiruppur {
+        left: 50%;
+        top: 19%;
+    }
+
+    .town-palladam {
+        left: 19%;
+        top: 30%;
+    }
+
+    .town-kangeyam {
+        left: 78%;
+        top: 31%;
+    }
+
+    .town-karur {
+        left: 78%;
+        top: 43%;
+    }
+
+    .town-coimbatore {
+        left: 19%;
+        top: 44%;
+    }
+
+    .town-pollachi {
+        left: 19%;
+        top: 70%;
+    }
+
+    .town-oddanchatram {
+        left: 79%;
+        top: 70%;
+    }
+
+    .town-udumalai {
+        left: 24%;
+        top: 84%;
+    }
+
+    .town-palani {
+        left: 70%;
+        top: 85%;
+    }
+
+
+    /* ---------- CENTER ---------- */
 
     .regional-center {
         width: 160px;
         height: 160px;
+        top: 55%;
     }
-
 
     .regional-center strong {
         font-size: 15px;
     }
 
+    .regional-star {
+        width: 32px;
+        height: 32px;
+        font-size: 13px;
+    }
 }
 
 
@@ -4573,4 +4713,14 @@ span:first-child {
         max-width: 100%;
         height: auto;
     }
+}
+
+.detailed-menu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.6s ease;
+}
+
+.detailed-menu.expanded {
+    max-height: 10000px;
 }
