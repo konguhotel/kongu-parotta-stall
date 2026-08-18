@@ -448,116 +448,69 @@ document.addEventListener("DOMContentLoaded", function () {
    MENU HEADER — OPEN / CLOSE
    ===================================================== */
 
-document.addEventListener(
-    "DOMContentLoaded",
-    function () {
+document.addEventListener("DOMContentLoaded", function () {
 
-        const menuSection =
-            document.getElementById("menu");
+    const menuSection = document.getElementById("menu");
+    const menuHeader = document.getElementById("menu-header-trigger");
+    const openButton = document.getElementById("open-menu-button");
 
-        const menuHeader =
-            document.getElementById(
-                "menu-header-trigger"
-            );
+    if (!menuSection || !menuHeader || !openButton) {
+        return;
+    }
 
-        const openButton =
-            document.getElementById(
-                "open-menu-button"
-            );
+    const buttonText = openButton.querySelector("span");
+    const buttonArrow = openButton.querySelector("strong");
 
+    function updateMenuButton() {
 
-        if (
-            !menuSection ||
-            !menuHeader
-        ) {
+        const isOpen = menuSection.classList.contains("menu-open");
+
+        if (isOpen) {
+            buttonText.textContent = "CLOSE FULL MENU";
+            buttonArrow.textContent = "↓";
+        } else {
+            buttonText.textContent = "EXPLORE FULL MENU";
+            buttonArrow.textContent = "↓";
+        }
+    }
+
+    function toggleDetailedMenu() {
+
+        menuSection.classList.toggle("menu-open");
+
+        updateMenuButton();
+    }
+
+    /*
+     * Clicking the menu header
+     */
+    menuHeader.addEventListener("click", function (event) {
+
+        /*
+         * PDF link should work normally
+         */
+        if (event.target.closest(".pdf-link")) {
             return;
         }
 
+        toggleDetailedMenu();
 
-        function openDetailedMenu() {
+    });
 
-            menuSection.classList.add(
-                "menu-open"
-            );
+    /*
+     * Explore Full Menu button
+     */
+    openButton.addEventListener("click", function (event) {
 
-        }
+        event.stopPropagation();
 
+        toggleDetailedMenu();
 
-        function closeDetailedMenu() {
+    });
 
-            menuSection.classList.remove(
-                "menu-open"
-            );
-
-        }
-
-
-        /*
-         * Clicking anywhere in the
-         * menu header opens the menu.
-         */
-
-        menuHeader.addEventListener(
-            "click",
-            function (event) {
-
-                /*
-                 * Do not toggle when the
-                 * customer clicks the PDF.
-                 */
-
-                if (
-                    event.target.closest(
-                        ".pdf-link"
-                    )
-                ) {
-                    return;
-                }
-
-
-                openDetailedMenu();
-
-            }
-        );
-
-
-        /*
-         * Big button
-         */
-
-        if (openButton) {
-
-            openButton.addEventListener(
-                "click",
-                function (event) {
-
-                    event.stopPropagation();
-
-                    openDetailedMenu();
-
-                }
-            );
-
-        }
-
-    }
-);
-
-const openMenuButton = document.getElementById("open-menu-button");
-const detailedMenu = document.getElementById("detailed-menu");
-
-openMenuButton.addEventListener("click", function () {
-
-    detailedMenu.classList.toggle("expanded");
-
-    const isExpanded = detailedMenu.classList.contains("expanded");
-
-    if (isExpanded) {
-        openMenuButton.querySelector("span").textContent = "CLOSE FULL MENU";
-        openMenuButton.querySelector("strong").textContent = "↑";
-    } else {
-        openMenuButton.querySelector("span").textContent = "EXPLORE FULL MENU";
-        openMenuButton.querySelector("strong").textContent = "↓";
-    }
+    /*
+     * Set initial button state
+     */
+    updateMenuButton();
 
 });

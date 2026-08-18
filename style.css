@@ -548,7 +548,7 @@ body.dark-mode .placeholder-section h2 {
 
     min-height: 100vh;
 
-    padding: 90px 0 120px;
+    padding: 90px 0 60px;
 
     position: relative;
 }
@@ -990,7 +990,7 @@ body.dark-mode .menu-item {
 @media (max-width: 900px) {
 
     .menu-section {
-        padding: 70px 0 100px;
+        padding: 70px 0 45px;
     }
 
     .menu-wrapper {
@@ -1097,9 +1097,7 @@ body.dark-mode .menu-item {
 
 .our-table-section {
     background: #f7f5f0;
-
-    padding: 110px 0 120px;
-
+    padding: 55px 0 40px;
     position: relative;
 }
 
@@ -1569,9 +1567,8 @@ body.dark-mode .table-tags span {
 @media (max-width: 700px) {
 
     .our-table-section {
-        padding: 70px 0 90px;
+        padding: 45px 0 90px;
     }
-
 
     .our-table-container {
         width: 90%;
@@ -1775,17 +1772,12 @@ body.dark-mode .table-tags span {
 /* =====================================================
    ADDRESS SECTION
    ===================================================== */
-
 .address-section {
     position: relative;
-
     background: #ebe7dc;
-
-    padding: 110px 0 100px;
-
+    padding: 55px 0 100px;
     overflow: hidden;
 }
-
 
 /* subtle texture */
 
@@ -1829,12 +1821,24 @@ body.dark-mode .table-tags span {
 
 .address-heading {
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 8px;
+    margin-bottom: 30px;
+}
 
-    align-items: flex-end;
+.address-heading span {
+    justify-self: start;
+}
 
-    justify-content: space-between;
+.address-heading h2 {
+    margin: 0;
+    justify-self: center;
+}
 
-    margin-bottom: 70px;
+.address-heading p {
+    justify-self: end;
 }
 
 
@@ -4224,7 +4228,7 @@ span:first-child {
 
     animation:
         menuReveal
-        0.45s ease
+        0.10s ease
         forwards;
 }
 
@@ -4249,6 +4253,12 @@ span:first-child {
 
     }
 
+}
+
+/* MENU OPEN STATE */
+
+.menu-section.menu-open .detailed-menu {
+    max-height: 10000px;
 }
 
 
@@ -4723,4 +4733,154 @@ span:first-child {
 
 .detailed-menu.expanded {
     max-height: 10000px;
+}
+
+/* =====================================================
+   WHATSAPP ORDER BUTTON
+   ===================================================== */
+
+.floating-whatsapp-button {
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    padding: 13px 22px;
+
+    border: none;
+
+    border-radius: 30px;
+
+    background: #59752c;
+
+    color: white;
+
+    font-family:
+        Arial,
+        sans-serif;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    text-decoration: none;
+
+    cursor: pointer;
+
+    box-shadow:
+        0 10px 30px rgba(60,50,35,0.18);
+
+    transition:
+        transform 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.floating-whatsapp-button:hover {
+
+    transform: translateY(-3px);
+
+    background: #4d6825;
+
+    box-shadow:
+        0 14px 35px rgba(70,90,35,0.25);
+}
+
+
+.floating-whatsapp-icon {
+
+    font-size: 16px;
+
+    line-height: 1;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .floating-whatsapp-button {
+
+      
+        padding: 12px 17px;
+
+        font-size: 12px;
+
+    }
+
+}
+
+/* =====================================================
+   FINAL ADDRESS SPACING + CENTERING FIX
+   ===================================================== */
+
+/* Reduce space after About section */
+.our-table-section {
+    padding-bottom: 40px;
+}
+
+/* Reduce space before Address heading */
+.address-section {
+    padding-top: 55px;
+}
+
+/* Desktop Address heading */
+.address-heading {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: end;
+    margin-bottom: 50px;
+}
+
+.address-heading span {
+    justify-self: start;
+}
+
+.address-heading h2 {
+    margin: 0;
+    justify-self: center;
+}
+
+.address-heading p {
+    justify-self: end;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 800px) {
+
+    .address-heading {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 8px;
+        margin-bottom: 30px;
+    }
+
+    .address-heading span,
+    .address-heading h2,
+    .address-heading p {
+        justify-self: auto;
+        text-align: center;
+    }
+}
+
+
+/* ================= SMALL PHONES ================= */
+
+@media (max-width: 500px) {
+
+    .address-section {
+        padding-top: 40px;
+    }
+
+    .address-heading {
+        margin-bottom: 20px;
+    }
 }
